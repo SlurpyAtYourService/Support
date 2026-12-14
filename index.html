@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b10">
+  <title>TrackMoney Support</title>
+
+  <style>
+    :root {
+      --bg: #090b10;
+      --surface: #12151d;
+      --border: #252a35;
+      --text: #f4f5f7;
+      --muted: #a0a6b4;
+      --accent: #65d6a5;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 40px 18px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    .container {
+      max-width: 650px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .logo {
+      color: var(--accent);
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+
+    header h1 {
+      font-size: 32px;
+      margin: 20px 0 8px;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 30px;
+    }
+
+    .field {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #0c0f16;
+      color: var(--text);
+      font: inherit;
+      font-size: 14px;
+      outline: none;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--accent);
+    }
+
+    textarea {
+      min-height: 150px;
+      resize: vertical;
+    }
+
+    input::placeholder, textarea::placeholder {
+      color: #707786;
+    }
+
+    select {
+      cursor: pointer;
+    }
+
+    button {
+      width: 100%;
+      padding: 15px;
+      border: none;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #07130e;
+      font-size: 15px;
+      font-weight: 750;
+      cursor: pointer;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+
+    button:hover {
+      opacity: 0.9;
+      transform: translateY(-1px);
+    }
+
+    .privacy {
+      color: var(--muted);
+      font-size: 12px;
+      text-align: center;
+      margin-top: 18px;
+      line-height: 1.6;
+    }
+
+    .privacy a, .contact a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .contact {
+      text-align: center;
+      color: var(--muted);
+      margin-top: 25px;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      color: #737b89;
+      font-size: 12px;
+      margin-top: 35px;
+    }
+
+    @media (max-width: 500px) {
+      .card {
+        padding: 22px;
+      }
+
+      header h1 {
+        font-size: 27px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <header>
+      <div class="logo">TrackMoney</div>
+      <h1>How can we help?</h1>
+      <p>Having an issue? Send us a message and we'll get back to you.</p>
+    </header>
+
+    <main class="card">
+
+      <form action="https://formsubmit.co/asahihaitoo@gmail.com"
+            method="POST">
+
+        <!-- Email configuration -->
+        <input type="hidden" name="_subject"
+               value="New TrackMoney Support Request">
+
+        <input type="hidden" name="_template" value="table">
+
+        <!-- Spam protection honeypot -->
+        <input type="text" name="_honey"
+               style="display:none" tabindex="-1"
+               autocomplete="off">
+
+        <div class="field">
+          <label for="name">Your name</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your name"
+            maxlength="100"
+            autocomplete="name"
+            required>
+        </div>
+
+        <div class="field">
+          <label for="email">Email address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@example.com"
+            maxlength="254"
+            autocomplete="email"
+            required>
+        </div>
+
+        <div class="field">
+          <label for="category">What do you need help with?</label>
+          <select id="category" name="category" required>
+            <option value="" disabled selected>
+              Select a category
+            </option>
+            <option value="Account">Account</option>
+            <option value="Face ID">Face ID</option>
+            <option value="Transactions">Transactions</option>
+            <option value="AI Features">AI Features</option>
+            <option value="Bug Report">Bug Report</option>
+            <option value="Feature Request">Feature Request</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="message">Your message</label>
+          <textarea
+            id="message"
+            name="message"
+            placeholder="Describe your issue or question..."
+            maxlength="5000"
+            required></textarea>
+        </div>
+
+        <button type="submit">
+          Send Message →
+        </button>
+
+        <p class="privacy">
+          Your information will be used to respond to your
+          support request. Please don't include passwords,
+          financial account credentials or sensitive financial
+          information.
+        </p>
+
+      </form>
+
+    </main>
+
+    <div class="contact">
+      Prefer email?
+      <a href="mailto:asahihaitoo@gmail.com">
+        Contact us directly
+      </a>
+    </div>
+
+    <footer>
+      © 2026 TrackMoney. All rights reserved.
+    </footer>
+
+  </div>
+
+</body>
+</html>
